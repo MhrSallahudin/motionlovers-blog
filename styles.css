@@ -307,6 +307,7 @@ td.price { font-weight: 600; white-space: nowrap; }
 .example strong { display: block; font-family: var(--head); font-size: 19px; letter-spacing: -0.02em; }
 .example:hover { border-color: var(--violet); }
 .examples.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.examples.one { grid-template-columns: minmax(0, 420px); }
 .examples.three .example span { font-size: 15px; }
 @media (max-width: 760px) {
   .examples.three { grid-template-columns: 1fr; }
