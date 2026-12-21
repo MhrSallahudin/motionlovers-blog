@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://blog.motionlovers.io/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://blog.motionlovers.io/ai-startup-explainer-videos</loc>
@@ -67,5 +67,25 @@
   <url>
     <loc>https://blog.motionlovers.io/explainer-video-script-timer</loc>
     <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.motionlovers.io/saas-onboarding-videos</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.motionlovers.io/explainer-video-brief-template</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.motionlovers.io/automotive-saas-product-demo-video</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.motionlovers.io/animated-vs-screen-recorded-product-demo</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.motionlovers.io/review-explainer-video-storyboard</loc>
+    <lastmod>2026-12-21</lastmod>
   </url>
 </urlset>

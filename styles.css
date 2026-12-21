@@ -458,3 +458,6 @@ td.price { font-weight: 600; white-space: nowrap; }
 .tool-long p { margin: 0 0 10px; color: var(--muted-light); }
 .tool-long li { margin: 0 0 8px; }
 @media (max-width: 860px) { .tool-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Copyable template */
+pre.template { white-space: pre-wrap; word-break: break-word; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 15px; line-height: 1.65; background: var(--white); border: 1px solid var(--line); border-left: 4px solid var(--violet); border-radius: 14px; padding: 20px 22px; margin: 8px 0 12px; color: var(--ink); }
