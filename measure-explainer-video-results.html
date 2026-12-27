@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9QF65MVD0L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted'});
+  gtag('consent', 'default', {analytics_storage: 'denied', region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});
+  gtag('js', new Date());
+  gtag('config', 'G-9QF65MVD0L');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Measure Explainer Video Results (Simple Metrics)</title>
+<meta name="description" content="How to tell if your explainer video works: play rate, how far people watch, clicks after watching and sign-ups, and tracking video plays in Google Analytics.">
+<link rel="canonical" href="https://blog.motionlovers.io/measure-explainer-video-results">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Sallahudin">
+<meta name="theme-color" content="#140F2E">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Motion Lover’s">
+<meta property="og:title" content="How to Measure Explainer Video Results">
+<meta property="og:description" content="Play rate, watch time, clicks and sign-ups, and how to track them.">
+<meta property="og:url" content="https://blog.motionlovers.io/measure-explainer-video-results">
+<meta property="og:image" content="https://blog.motionlovers.io/og-measure-explainer-video-results.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to Measure Explainer Video Results, a guide by Motion Lover’s">
+<meta property="article:published_time" content="2026-12-28">
+<meta property="article:author" content="Sallahudin">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Measure Explainer Video Results">
+<meta name="twitter:description" content="Play rate, watch time, clicks and sign-ups, and how to track them.">
+<meta name="twitter:image" content="https://blog.motionlovers.io/og-measure-explainer-video-results.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="https://www.motionlovers.io/apple-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://blog.motionlovers.io/measure-explainer-video-results#article",
+      "headline": "How to Measure Explainer Video Results: The Few Metrics That Matter",
+      "description": "How to tell if your explainer video works: play rate, how far people watch, clicks after watching and sign-ups, and tracking video plays in Google Analytics.",
+      "image": "https://blog.motionlovers.io/og-measure-explainer-video-results.png",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://blog.motionlovers.io/measure-explainer-video-results",
+      "keywords": "measure explainer video, video metrics saas, video analytics, play rate, video completion rate, google analytics video tracking",
+      "author": {
+        "@type": "Person",
+        "name": "Sallahudin",
+        "jobTitle": "Motion designer",
+        "url": "https://www.motionlovers.io/",
+        "sameAs": [
+          "https://www.fiverr.com/mhrsallauhdin",
+          "https://www.upwork.com/freelancers/~0162dde0cca5a07653",
+          "https://www.youtube.com/@MhrSallaudin"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Motion Lover’s",
+        "url": "https://www.motionlovers.io/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.motionlovers.io/apple-icon"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Motion Lover’s",
+          "item": "https://www.motionlovers.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://blog.motionlovers.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Measure explainer video results",
+          "item": "https://blog.motionlovers.io/measure-explainer-video-results"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the most important explainer video metric?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Whether the page converts better with the video: more sign-ups, bookings or sales. Play rate and watch time explain why."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Google Analytics track video plays?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For embedded YouTube videos with JavaScript API support enabled, enhanced measurement can record starts, progress and completion. Other players need their own tracking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a good play rate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It varies by page and placement. Compare against your own page over time rather than a general number, and test the poster frame and placement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should I wait before judging a video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Until a few hundred people have seen the page, and with similar traffic before and after."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the article</a>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="https://www.motionlovers.io/" aria-label="Motion Lover’s home"><b aria-hidden="true">M</b>Motion Lover’s</a>
+    <nav class="nav" aria-label="Main">
+      <a class="link" href="https://www.motionlovers.io/work">Work</a>
+      <a class="link" href="https://www.motionlovers.io/saas-explainer-videos">Explainers</a>
+      <a class="link" href="https://www.motionlovers.io/product-demo-videos">Demos</a>
+      <a class="link" href="/" aria-current="page">Blog</a>
+      <a class="btn" href="https://calendly.com/hello-motionlovers/30min">Book a call <span aria-hidden="true">→</span></a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="crumbs"><a href="https://www.motionlovers.io/">Home</a> / <a href="/">Blog</a> / Results</p>
+    <span class="kicker">Results</span>
+    <h1>How to measure <em>explainer video results.</em></h1>
+    <p class="lead">A video is working when people press play, keep watching and then do what you asked. Here are the few numbers that show it, and how to see them.</p>
+    <div class="meta">
+      <span class="avatar" aria-hidden="true">S</span>
+      <span>By <strong>Sallahudin</strong>, motion designer and founder of Motion Lover’s</span>
+      <span><time datetime="2026-12-28">28 December 2026</time> · 5 min read</span>
+    </div>
+  </div>
+</section>
+
+<main id="main">
+<article class="article">
+
+<div class="answer">
+<p><strong>Short answer:</strong> Track four things: how many visitors press play, how far they watch, whether they click your call to action afterwards, and whether the page converts better with the video than without it. Your video host shows the first two; Google Analytics can show the rest.</p>
+</div>
+
+<h2>The four numbers that matter</h2>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th scope="col">Metric</th><th scope="col">What it tells you</th><th scope="col">If it’s low</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Play rate</strong></td><td>Share of visitors who press play</td><td>Try a new poster frame, place or length label</td></tr>
+<tr><td><strong>Watch time</strong></td><td>How far people get before leaving</td><td>Tighten the opening, check where they drop</td></tr>
+<tr><td><strong>Clicks after</strong></td><td>Whether viewers take the next step</td><td>Make the call to action clearer and match the button</td></tr>
+<tr><td><strong>Page conversion</strong></td><td>Whether the page gets more sign-ups or bookings</td><td>Compare before and after, or test with and without</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Where people drop off</h2>
+
+<p>Most video hosts show a retention graph: how many viewers are still watching at each second. A big drop in the first few seconds points to the opening; see <a href="/explainer-video-hooks">explainer video hooks</a>. A drop in the middle often means one scene runs long. Viewers who reach the end but don’t click point to the ending; see <a href="/explainer-video-call-to-action">how to end your video</a>.</p>
+
+<h2>Tracking plays with Google Analytics</h2>
+
+<p>Google Analytics 4 can record video plays without extra code in one case. With enhanced measurement turned on, it tracks embedded YouTube videos that have JavaScript API support enabled, and records when a video starts, passes 10%, 25%, 50% and 75%, and finishes. Videos from other players need their own tracking or the player’s own analytics.</p>
+<p class="source">Source: <a href="https://support.google.com/analytics/answer/9216061" rel="noopener">Google Analytics Help, enhanced measurement events</a>.</p>
+
+<h2>Compare fairly</h2>
+
+<ul>
+<li><strong>Before and after:</strong> note the page’s sign-up rate for a few weeks before the video goes live, then compare.</li>
+<li><strong>With and without:</strong> if your site tool can split traffic, show the video to half of visitors.</li>
+<li><strong>Same period length</strong> and similar traffic sources, so a campaign or holiday doesn’t skew it.</li>
+</ul>
+
+<h2>For ads, look at cost per result</h2>
+
+<p>For video ads, views alone say little. Compare the cost per click, sign-up or booking between your video ads and your other ads, and between different hooks on the same video.</p>
+
+<h2>Give it enough time</h2>
+
+<p>A few dozen visits are not enough to judge. Wait until a few hundred people have seen the page before drawing conclusions, and change one thing at a time: the poster, the hook or the ending.</p>
+
+<p>Still deciding where to put the video? Read <a href="/explainer-video-on-homepage">how to add an explainer video to your homepage</a>.</p>
+
+<section class="faq" aria-labelledby="faq">
+<h2 id="faq">FAQ</h2>
+
+<details>
+<summary>What is the most important explainer video metric?</summary>
+<p>Whether the page converts better with the video: more sign-ups, bookings or sales. Play rate and watch time explain why.</p>
+</details>
+
+<details>
+<summary>Can Google Analytics track video plays?</summary>
+<p>For embedded YouTube videos with JavaScript API support enabled, enhanced measurement can record starts, progress and completion. Other players need their own tracking.</p>
+</details>
+
+<details>
+<summary>What is a good play rate?</summary>
+<p>It varies by page and placement. Compare against your own page over time rather than a general number, and test the poster frame and placement.</p>
+</details>
+
+<details>
+<summary>How long should I wait before judging a video?</summary>
+<p>Until a few hundred people have seen the page, and with similar traffic before and after.</p>
+</details>
+</section>
+
+</article>
+</main>
+
+<section class="cta" aria-labelledby="cta-title">
+  <div class="box">
+    <h2 id="cta-title">Want a video worth measuring?</h2>
+    <p>Book a free 30-minute call or send a brief, and I’ll reply within 24 hours with a script idea, a quote and a timeline.</p>
+    <div class="actions">
+      <a class="btn" href="https://calendly.com/hello-motionlovers/30min">Book a free call <span aria-hidden="true">→</span></a>
+      <a class="btn ghost" href="https://www.motionlovers.io/#contact">Send a brief <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Motion Lover’s · SaaS explainer videos, product demos and ads by Sallahudin</span>
+    <nav aria-label="Footer">
+      <a href="https://www.motionlovers.io/">Home</a>
+      <a href="https://www.motionlovers.io/work">Work</a>
+      <a href="/">Blog</a>
+      <a href="https://www.motionlovers.io/privacy">Privacy</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
